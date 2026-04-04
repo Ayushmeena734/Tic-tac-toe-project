@@ -10,6 +10,11 @@
 
 <h1>*** Tic Tac Toe ***</h1>
 
+<div class="controls">
+    <button onclick="setMode(false)">2 Player Mode</button>
+    <button onclick="setMode(true)">Vs Computer</button>
+</div>
+
 <div class="board">
 <button class="cell" onclick="move(1)"></button>
 <button class="cell" onclick="move(2)"></button>
@@ -25,6 +30,7 @@
 </div>
 
 <h2 id="status"></h2>
+<h3 id="modeText">Mode: 2 Players</h3>
 
 <button onclick="restart()">Restart Game</button>
 
